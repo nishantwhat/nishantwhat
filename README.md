@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-nishantwhat-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nishantwhat)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishant_Bothra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/nishant-bothra)
-[![Email](https://img.shields.io/badge/Email-sit.nishant@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sit.nishant@gmail.com)
+[![Email](https://img.shields.io/badge/Email-sit.nishant@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bothranishant1@gmail.com)
 
 </div>
 
