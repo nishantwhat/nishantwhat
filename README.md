@@ -1,171 +1,208 @@
-```
-╔══════════════════════════════════════════════════════════════╗
-║                    NISHANT BOTHRA                           ║
-║           AI/ML | Cybersecurity | Systems                   ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-**Domain:** ML Systems, Cryptographic Engineering, API Security  
-**Focus:** Building structured systems at the intersection of ML pipelines and security primitives  
-**Status:** Active — systems engineering + security research  
-
----
-
-## 🎯 Current Focus Matrix
-
-| Domain | Work | Depth |
-|--------|------|-------|
-| **Machine Learning** | Security-driven feature engineering, threat detection pipelines | ⚡⚡⚡ |
-| **Cybersecurity** | Cryptographic systems, API abuse detection, CTF design | ⚡⚡⚡ |
-| **Systems** | Modular backend design, secure deletion, authenticated encryption | ⚡⚡ |
-| **Research** | Hybrid ML architectures, AST-based code analysis | ⚡ |
-
----
-
-## 🏗️ Project System
-
-<details open>
-<summary><b>API Abuse Detection Engine</b></summary>
-
-**Problem:** Detecting Layer-7 attacks from high-dimensional request logs in real-time
-
-**Architecture:**
-- Feature extraction: lexical, behavioral, request-level statistical properties
-- Classification: Logistic Regression, Random Forest, Gradient Boosting ensemble
-- Evaluation: F1, Precision, Recall, ROC-AUC, confusion matrix analysis
-
-**Key Technical Decisions:**
-- Nested JSON parsing for complex HTTP payloads
-- Behavioral windowing for temporal attack patterns
-- Hyperparameter tuning via grid search + cross-validation
-
-**Status:** Active — production-grade ML pipeline
-
-**Repo:** [api-abuse-detection](https://github.com/nishantwhat/api-abuse-detection)
-
-</details>
-
-<details open>
-<summary><b>SecureFS — Cryptographic File System</b></summary>
-
-**Problem:** Building a file system with authenticated encryption, tamper-evidence, and secure deletion
-
-**Architecture:**
-- Encryption: AES-256-GCM with PBKDF2 key derivation
-- Key management: Iteration tuning for resistance against brute-force attacks
-- Secure deletion: Overwrite protocols for preventing data recovery
-
-**Key Technical Decisions:**
-- Interface-driven modular design for extensibility
-- Authenticated encryption for combined confidentiality + integrity
-- Tamper-evident metadata validation
-
-**Status:** Evolving — active development and security hardening
-
-**Repo:** [securefs](https://github.com/nishantwhat/securefs)
-
-</details>
-
-<details open>
-<summary><b>Code-Sentinel — AI Code Review System</b></summary>
-
-**Problem:** Automated vulnerability detection through multi-agent semantic analysis
-
-**Architecture:**
-- AST parsing and dependency graph construction
-- Hybrid retrieval with context-aware embedding
-- Multi-agent reasoning with local LLM inference
-
-**Contribution Scope:**
-- Research & system design documentation
-- Architectural guidance for hybrid retrieval
-- Not primary implementation contributor
-
-**Status:** Research-heavy — documentation-driven contribution
-
-**Repo:** [code-sentinel](https://github.com/nishantwhat/code-sentinel)
-
-</details>
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8936?style=flat-square&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-
-**ML & Data**  
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Systems & Databases**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C87?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 📈 Development Timeline
-
-```
-2024
-  ├─ Programming foundations (C, Python)
-  └─ Algorithm design & problem solving
-
-2025
-  ├─ Machine learning pipelines
-  ├─ Cryptographic systems
-  ├─ Backend architecture
-  └─ Community: CTF design, workshops
-
-2026
-  ├─ Security-ML intersection
-  ├─ Modular systems engineering
-  ├─ Research-driven architecture
-  └─ API security & threat detection
-```
-
----
-
-## 📊 Repository Landscape
-
-| Category | Focus | Examples |
-|----------|-------|----------|
-| **Core Systems** | Primary implementations in ML, crypto, security | API Abuse Detection, SecureFS |
-| **Experiments** | Prototypes, exploration, algorithm trials | Various security + ML implementations |
-| **Learning** | Forked repos, references, external systems | Security frameworks, ML implementations |
-
----
-
-## 📉 Activity & Impact
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishantwhat&show_icons=true&theme=dark&hide_border=true&count_private=true&card_width=500)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nishantwhat&layout=compact&theme=dark&hide_border=true&card_width=500)
-
----
-
-## 🔗 Network
-
-| Channel | Link |
-|---------|------|
-| **Email** | [bothranishant1@gmail.com](mailto:bothranishant1@gmail.com) |
-| **LinkedIn** | [nishant-bothra](https://in.linkedin.com/in/nishant-bothra) |
-| **GitHub** | [@nishantwhat](https://github.com/nishantwhat) |
-
----
+<div align="center">
+  <img src="./assets/profile-header.svg" alt="Nishant Bothra — ML Systems, Cybersecurity, Research" width="100%">
+</div>
 
 <div align="center">
 
-**Building at the intersection of ML pipelines, cryptographic systems, and security engineering.**
+[![GitHub](https://img.shields.io/badge/GitHub-nishantwhat-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nishantwhat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nishant_Bothra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/nishant-bothra)
+[![Email](https://img.shields.io/badge/Email-sit.nishant@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sit.nishant@gmail.com)
 
-Last updated: 2026-05-02
+</div>
+
+<!-- INTRODUCTION_PLACEHOLDER: Replace this comment with a personal introduction. -->
+
+<br>
+
+## Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [CodeSentinel](https://github.com/nishantwhat/CodeSentinel)
+
+> Fully local, multi-agent code review and incremental documentation.
+
+Deterministic AST analysis feeds ten specialized worker agents and a 14B synthesis model. Hybrid retrieval combines HNSW symbol search with import-aware dependency graph expansion.
+
+**Signals** · AST static rules · 10-agent review · HNSW + NetworkX · Ollama  
+**Stack** · Python · ChromaDB · SQLite · NetworkX · Ollama
+
+</td>
+<td width="50%" valign="top">
+
+### [API Abuse Detection](https://github.com/nishantwhat/api-abuse-detection)
+
+> Layer-7 API threat classification from nested HTTP traffic logs.
+
+Transforms lexical, request-level and stateful behavioral features into multi-class abuse predictions across SQLi, XSS, RCE, traversal and other attack categories.
+
+**Signals** · 60-second rolling features · macro-F1 evaluation · model artifacts  
+**Stack** · Python · Pandas · NumPy · Scikit-learn
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [SecureFS](https://github.com/nishantwhat/SecureFS)
+
+> Terminal-native cryptographic file security engine.
+
+AES-256-GCM encryption, PBKDF2 key derivation, authentication tags and interface-driven secure deletion profiles are composed through a Java service layer.
+
+**Signals** · tamper-evident output · 310K+ KDF rounds · secure wipe modes  
+**Stack** · Java · Gradle · AES-GCM · PBKDF2 · SHA-256
+
+</td>
+<td width="50%" valign="top">
+
+### [HireSense](https://github.com/nishantwhat/HireSense)
+
+> Adversarial, CPU-only candidate discovery and ranking pipeline.
+
+Streams 100,000 profiles, filters impossible timelines and low-engagement profiles, then ranks the top semantic candidates under strict memory and runtime constraints.
+
+**Signals** · <16 GB RAM · streaming ingestion · 60/40 final blend  
+**Stack** · Python · Pandas · TF-IDF · Scikit-learn
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [UTXO](https://github.com/nishantwhat/UTXO)
+
+> Fused blockchain and P2P analysis for Bitcoin anomaly detection.
+
+Builds a wallet/IP/TXID entity graph from synthetic transaction traffic, adds graph and behavioral features, and reports explainable ranked alerts.
+
+**Signals** · entity graph · Extended Isolation Forest · TreeSHAP · synthetic ground truth  
+**Stack** · Python · Pandas · NetworkX · Streamlit · PyVis · Docker
+
+</td>
+<td width="50%" valign="top">
+
+### [GreenAI](https://github.com/nishantwhat/green_ai)
+
+> Hardware-aware model optimization and energy-efficiency research.
+
+Benchmarks quantization, structural pruning and knowledge distillation for an edge deployment sentiment model using CodeCarbon telemetry.
+
+**Signals** · CPU/GPU energy · 45% CPU result · 71% GPU result · Pareto analysis  
+**Stack** · Python · PyTorch · Hugging Face · CodeCarbon · Scikit-learn
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Context Archaeologist](https://github.com/nishantwhat/ContextArchaeologist)
+
+> Multi-agent investigation of fragmented workplace archives.
+
+A LangGraph lead/scout/auditor workflow reconstructs timelines, resolves authority and contradictions, and abstains when citation evidence is missing.
+
+**Signals** · 3-agent workflow · 13-document corpus · 76 passages · 14 tests  
+**Stack** · Python · LangGraph · Ollama · RapidFuzz · Streamlit
+
+</td>
+<td width="50%" valign="top">
+
+### [RobustRAG](https://github.com/nishantwhat/RobustRAG)
+
+> Hallucination detection framework for retrieval-augmented generation.
+
+Compares answer-preserving and intelligent-context tokenization strategies against RAGTruth with classical, DeBERTa and Longformer classifiers.
+
+**Signals** · 17,790 records · 79.78% best accuracy · 2,700 test records  
+**Stack** · Python · PyTorch · Transformers · Longformer · DeBERTa
+
+</td>
+</tr>
+</table>
+
+## Publication
+
+<table>
+<tr>
+<td width="22%" align="center" valign="middle">
+
+**ICSIT 2026**
+
+IEEE · `70359`
+
+</td>
+<td width="78%" valign="middle">
+
+### [Hardware-Aware Green AI: Energy-Efficient Optimization of NLP Models Using Quantization, Pruning, and Distillation](https://github.com/nishantwhat/green_ai)
+
+**Co-author** · 2nd International Conference on Sustainability, Innovation & Technology · September 26–27, 2026
+
+> Quantization, pruning and knowledge distillation evaluated through model performance and computational energy trade-offs.
+
+</td>
+</tr>
+</table>
+
+## Technical Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,r,javascript&theme=dark" alt="Languages">
+<br>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,pandas,numpy,gradle,docker,git,linux&theme=dark" alt="ML and systems tools">
+
+</div>
+
+<div align="center">
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-4F86C6?style=for-the-badge&logo=python&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![CodeCarbon](https://img.shields.io/badge/CodeCarbon-2F855A?style=for-the-badge&logo=leaflet&logoColor=white)
+
+</div>
+
+## Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nishantwhat&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github">
+  <img src="https://github-readme-stats.vercel.app/api?username=nishantwhat&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" width="49%" alt="GitHub statistics">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantwhat&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishantwhat&layout=compact&theme=default&hide_border=true&langs_count=8" width="49%" alt="Top programming languages">
+</picture>
+
+</div>
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=nishantwhat&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)
+
+![Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=nishantwhat&theme=tokyo-night&hide_border=true&area=true)
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=nishantwhat&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1)
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nishantwhat/nishantwhat/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/nishantwhat/nishantwhat/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+<div align="center">
+
+`profile README` · maintained as a visual index of systems, research and security work
 
 </div>
