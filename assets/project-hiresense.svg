@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="176" viewBox="0 0 720 176">
+<rect width="720" height="176" rx="16" fill="#111827"/><path d="M0 16A16 16 0 0 1 16 0h688a16 16 0 0 1 16 16v3H0z" fill="#202A38"/><text x="22" y="13" fill="#AAB8CA" font-family="monospace" font-size="10">STREAM / FILTER / RANK</text>
+<g fill="#192B3A" stroke="#74B8C8"><rect x="25" y="50" width="135" height="77" rx="8"/><rect x="224" y="50" width="144" height="77" rx="8"/><rect x="438" y="50" width="116" height="77" rx="8"/></g>
+<g fill="#DFE8EF" font-family="monospace" font-size="10"><text x="40" y="74">100,000 profiles</text><text x="40" y="94">streamed batches</text><text x="240" y="74">timeline checks</text><text x="240" y="94">engagement filter</text><text x="455" y="74">TF-IDF</text><text x="455" y="94">ranked match</text></g>
+<path d="M160 88h64m144 0h70m116 0h53" stroke="#849BAE" stroke-width="2"/><path d="M584 51h86v76h-86z" stroke="#E2B66A" fill="#28291F" rx="8"/><text x="596" y="78" fill="#E2B66A" font-family="monospace" font-size="10">TOP</text><text x="596" y="98" fill="#DFE8EF" font-family="monospace" font-size="10">candidates</text>
+<text x="25" y="153" fill="#84B3BC" font-family="monospace" font-size="10">BOUNDED MEMORY / CPU ONLY / SEMANTIC RELEVANCE</text></svg>

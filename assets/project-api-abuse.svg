@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="176" viewBox="0 0 720 176">
+<rect width="720" height="176" rx="16" fill="#111827"/><path d="M0 16A16 16 0 0 1 16 0h688a16 16 0 0 1 16 16v3H0z" fill="#202A38"/><text x="22" y="13" fill="#AAB8CA" font-family="monospace" font-size="10">TRAFFIC / FEATURE WINDOWS / CLASSIFIER</text>
+<g fill="#1C2C3B" stroke="#4FB3BF"><rect x="26" y="53" width="130" height="75" rx="8"/><rect x="208" y="53" width="150" height="75" rx="8"/><rect x="412" y="53" width="120" height="75" rx="8"/></g><path d="M156 90h52m150 0h54m120 0h80" stroke="#AAB8CA" stroke-width="2"/>
+<g font-family="monospace" font-size="11" fill="#E3EAF1"><text x="41" y="78">HTTP logs</text><text x="41" y="99">nested requests</text><text x="222" y="78">lexical · request</text><text x="222" y="99">60s behavior</text><text x="431" y="78">multi-class</text><text x="431" y="99">threat score</text></g>
+<g transform="translate(557 55)" font-family="monospace" font-size="10"><text y="12" fill="#4FB3BF">SQLi</text><text y="29" fill="#E2B66A">XSS</text><text y="46" fill="#D88991">RCE</text><text y="63" fill="#A8A4E6">TRAVERSAL</text></g>
+<path d="M26 147h665" stroke="#344354"/><text x="26" y="164" fill="#7FAAB5" font-family="monospace" font-size="10">SIGNAL → ROLLING FEATURES → EVALUATED PREDICTION</text></svg>

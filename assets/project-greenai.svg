@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="176" viewBox="0 0 720 176">
+<rect width="720" height="176" rx="16" fill="#101B1B"/><path d="M0 16A16 16 0 0 1 16 0h688a16 16 0 0 1 16 16v3H0z" fill="#1B302D"/><text x="22" y="13" fill="#AABDB5" font-family="monospace" font-size="10">GREENAI / EDGE MODEL STUDY</text>
+<g fill="#1B3029" stroke="#75C69A" stroke-width="1.5"><rect x="26" y="55" width="132" height="66" rx="8"/><rect x="211" y="55" width="141" height="66" rx="8"/><rect x="405" y="55" width="129" height="66" rx="8"/></g>
+<g fill="#E0EEE5" font-family="monospace" font-size="10"><text x="43" y="80">sentiment model</text><text x="43" y="98">edge deployment</text><text x="226" y="80">quantize · prune</text><text x="226" y="98">distill</text><text x="422" y="80">CodeCarbon</text><text x="422" y="98">CPU / GPU</text></g>
+<path d="M158 88h53m141 0h53m129 0h37" stroke="#9DB8A9" stroke-width="2"/><path d="M572 122v-55h105" stroke="#536D60"/><path d="m581 112 21-17 20 5 20-25 20 10" fill="none" stroke="#FFC857" stroke-width="2"/><circle cx="642" cy="75" r="3" fill="#FFC857"/><text x="570" y="150" fill="#AAC5B4" font-family="monospace" font-size="9">ENERGY × ACCURACY</text>
+<text x="26" y="151" fill="#75C69A" font-family="monospace" font-size="10">MEASURE THE TRADE-OFF, NOT JUST THE MODEL</text></svg>
